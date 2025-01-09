@@ -4,9 +4,8 @@
     <div :class="$style.bt" :style="bTStyle">{{bT}}</div>
   </div>
 </template>
-<script lang="ts">
+<script>
   import { defineComponent } from "vue";
-  import type * as CSS from "csstype";
 
   export default defineComponent({
     name: "Component1",
@@ -19,12 +18,12 @@
       bTMinWidth: { type: [Object, Array, String, Number, Boolean] },
     },
     computed: {
-      divStyle(): CSS.Properties {
+      divStyle() {
         return {
           width: this.divWidth,
         };
       },
-      bTStyle(): CSS.Properties {
+      bTStyle() {
         return {
           width: this.bTWidth,
           flex: this.bTFlex,

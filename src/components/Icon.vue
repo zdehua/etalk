@@ -4,7 +4,7 @@
     <img :class="$style.icon1" alt="" src="/-8.svg" />
   </div>
 </template>
-<script lang="ts">
+<script>
   import { defineComponent } from "vue";
 
   export default defineComponent({

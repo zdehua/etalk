@@ -4,9 +4,8 @@
     <Component2 prop="屏蔽" />
   </div>
 </template>
-<script lang="ts">
+<script>
   import { defineComponent } from "vue";
-  import type * as CSS from "csstype";
   import Component2 from "./Component2.vue";
 
   export default defineComponent({
@@ -23,14 +22,14 @@
       divMinWidth: { type: [Object, Array, String, Number, Boolean] },
     },
     computed: {
-      directMessagesStyle(): CSS.Properties {
+      directMessagesStyle() {
         return {
           alignSelf: this.directMessagesAlignSelf,
           flex: this.directMessagesFlex,
           minWidth: this.directMessagesMinWidth,
         };
       },
-      div3Style(): CSS.Properties {
+      div3Style() {
         return {
           display: this.divDisplay,
           minWidth: this.divMinWidth,

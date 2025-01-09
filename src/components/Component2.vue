@@ -5,9 +5,8 @@
     <div :class="$style.iconWrapper"><Icon /></div>
   </div>
 </template>
-<script lang="ts">
+<script>
   import { defineComponent } from "vue";
-  import type * as CSS from "csstype";
   import Icon from "./Icon.vue";
 
   export default defineComponent({
@@ -25,7 +24,7 @@
       divMinWidth: { type: [Object, Array, String, Number, Boolean] },
     },
     computed: {
-      div1Style(): CSS.Properties {
+      div1Style() {
         return {
           position: this.divPosition,
           gap: this.divGap,
@@ -35,7 +34,7 @@
           alignSelf: this.divAlignSelf,
         };
       },
-      div2Style(): CSS.Properties {
+      div2Style() {
         return {
           width: this.divWidth1,
           minWidth: this.divMinWidth,

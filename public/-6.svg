@@ -1,0 +1,5 @@
+<svg width="320" height="22" viewBox="0 0 320 22" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 11C0 8.79086 1.79086 7 4 7H316C318.209 7 320 8.79086 320 11V11C320 13.2091 318.209 15 316 15H4C1.79086 15 0 13.2091 0 11V11Z" fill="#40424A"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M0 11C0 8.79086 1.79086 7 4 7H156C158.209 7 160 8.79086 160 11V11C160 13.2091 158.209 15 156 15H4C1.79086 15 0 13.2091 0 11V11Z" fill="#326FEF"/>
+<circle cx="155" cy="11" r="9" fill="#326FEF" stroke="white" stroke-width="4"/>
+</svg>
